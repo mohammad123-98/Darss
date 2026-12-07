@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "createdAt": 1795777585690,
+  "users": [
+    {
+      "id": "u_admin",
+      "username": "admin",
+      "displayName": "مدیر درس‌خانه",
+      "role": "admin",
+      "passHash": "scrypt$908c556474364d9de75c4bcb687c384c$cd2800d984276d2063914d85c5ab2b7289d236daeab0c15a189ed286bef77fdd3bbbb9dac85c181f83057646724243a381ca8b3edb473b83b13a500dd3bc18e6",
+      "passEnc": "v1.Fja3hfzmJCsY_jQN.tRuQDbcAa4tPQWtbFxPGvA.eotB9KWTViAv",
+      "banned": false,
+      "createdAt": 1795777585690,
+      "lastLoginAt": 1796642981043
+    }
+  ],
+  "sessions": [
+    {
+      "token": "27e56bb8ba9f3056f408b4087ec79a394eac39f6905c4e973f0d7f39210cc378",
+      "userId": "u_admin",
+      "createdAt": 1796642981043,
+      "expiresAt": 1799234981043
+    }
+  ],
+  "grades": [
+    {
+      "id": "g7",
+      "title": "پایه هفتم",
+      "short": "هفتم",
+      "numeral": "۷",
+      "description": "اولین قدم در متوسطه اول؛ پایه‌ای برای ساختن آینده.",
+      "color1": "#6d5efc",
+      "color2": "#a78bfa",
+      "order": 1
+    },
+    {
+      "id": "g8",
+      "title": "پایه هشتم",
+      "short": "هشتم",
+      "numeral": "۸",
+      "description": "یک سال پر از تجربه، تمرین و یادگیری عمیق‌تر.",
+      "color1": "#0ea5a0",
+      "color2": "#34d399",
+      "order": 2
+    },
+    {
+      "id": "g9",
+      "title": "پایه نهم",
+      "short": "نهم",
+      "numeral": "۹",
+      "description": "سال انتخاب مسیر؛ آماده‌سازی برای دوره متوسطه دوم.",
+      "color1": "#f59e0b",
+      "color2": "#fb7185",
+      "order": 3
+    }
+  ],
+  "subjects": [
+    {
+      "id": "s_math",
+      "title": "ریاضی",
+      "icon": "📐",
+      "gradeIds": [
+        "g7",
+        "g8",
+        "g9"
+      ],
+      "order": 1
+    },
+    {
+      "id": "s_science",
+      "title": "علوم تجربی",
+      "icon": "🔬",
+      "gradeIds": [
+        "g7",
+        "g8",
+        "g9"
+      ],
+      "order": 2
+    },
+    {
+      "id": "s_farsi",
+      "title": "فارسی",
+      "icon": "📖",
+      "gradeIds": [
+        "g7",
+        "g8",
+        "g9"
+      ],
+      "order": 3
+    },
+    {
+      "id": "s_arabic",
+      "title": "عربی",
+      "icon": "🕌",
+      "gradeIds": [
+        "g7",
+        "g8",
+        "g9"
+      ],
+      "order": 4
+    },
+    {
+      "id": "s_english",
+      "title": "زبان انگلیسی",
+      "icon": "🔤",
+      "gradeIds": [
+        "g7",
+        "g8",
+        "g9"
+      ],
+      "order": 5
+    },
+    {
+      "id": "s_social",
+      "title": "مطالعات اجتماعی",
+      "icon": "🌍",
+      "gradeIds": [
+        "g7",
+        "g8",
+        "g9"
+      ],
+      "order": 6
+    },
+    {
+      "id": "s_payam",
+      "title": "پیام‌های آسمان",
+      "icon": "🕊️",
+      "gradeIds": [
+        "g7",
+        "g8",
+        "g9"
+      ],
+      "order": 7
+    },
+    {
+      "id": "s_quran",
+      "title": "قرآن",
+      "icon": "📿",
+      "gradeIds": [
+        "g7",
+        "g8",
+        "g9"
+      ],
+      "order": 8
+    },
+    {
+      "id": "s_defa",
+      "title": "آمادگی دفاعی",
+      "icon": "🎖️",
+      "gradeIds": [
+        "g9"
+      ],
+      "order": 9
+    },
+    {
+      "id": "s_tadbir",
+      "title": "تفکر و سبک زندگی",
+      "icon": "🧠",
+      "gradeIds": [
+        "g7",
+        "g8"
+      ],
+      "order": 10
+    }
+  ],
+  "types": [
+    {
+      "id": "t_exam",
+      "title": "نمونه سوال",
+      "icon": "📝",
+      "slug": "exam",
+      "description": "آزمون‌ها و نمونه سوال‌های امتحانی همراه با پاسخ",
+      "color": "#6d5efc",
+      "order": 1
+    },
+    {
+      "id": "t_note",
+      "title": "جزوه",
+      "icon": "📚",
+      "slug": "note",
+      "description": "خلاصه درس‌ها، نکته‌ها و جزوه‌های دست‌نویس",
+      "color": "#0ea5a0",
+      "order": 2
+    }
+  ],
+  "items": [],
+  "meta": {
+    "demoSeeded": true
+  }
+}
